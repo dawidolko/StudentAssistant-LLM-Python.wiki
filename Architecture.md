@@ -21,3 +21,5 @@ The command line and the web app are thin layers over one `Assistant` class.
 | `evaluate.py` | Metrics |
 | `service.py` | `Assistant`, shared by both interfaces |
 | `cli/`, `web/` | Typer commands; Gradio app with one module per view |
+
+![Documents view: paragraphs found for a question about the dormitory and the register of all paragraphs](https://raw.githubusercontent.com/dawidolko/StudentAssistant-LLM-Python/main/docs/screenshots/05_knowledge.png)
